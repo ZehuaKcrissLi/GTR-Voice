@@ -3,3 +3,7 @@
 *.3 linguist-language=text
 *.3 linguist-documentation
 *.1 linguist-documentation
+
+# Treat bundled CMU pronunciation data as vendored plain text.
+/FastPitch-GTR/cmudict/** linguist-vendored
+/FastPitch-GTR/cmudict/cmudict-0.7b linguist-language=Text
